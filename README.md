@@ -378,7 +378,7 @@ La vidéo présente le parcours complet de l'application :
 5. Déclaration d'un forfait.
 6. Génération de la phase éliminatoire, jusqu'à la finale et au champion.
 
-https://drive.google.com/file/d/1BZHltNnG4FHWBngZH7PaSxbJbCiotXw9/view?usp=drive_link
+[https://drive.google.com/file/d/1BZHltNnG4FHWBngZH7PaSxbJbCiotXw9/view?usp=drive_link](https://drive.google.com/drive/folders/1yEYQi3eA9Q_-qOzI2qXX1wYg-_9NBjw4)
 
 ---
 
